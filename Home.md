@@ -6,3 +6,5 @@ Address sources:
 
 [NHS Choices Hospitals](https://data.gov.uk/dataset/hospitals_)
 
+[FHRS](https://api.ratings.food.gov.uk/Help/Index/)
+
