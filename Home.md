@@ -8,3 +8,5 @@ Address sources:
 
 [FHRS](https://api.ratings.food.gov.uk/Help/Index/)
 
+[UK Post Office Branch Data](https://osm.mathmos.net/postoffice/data/)
+
