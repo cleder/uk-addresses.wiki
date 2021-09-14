@@ -1,1 +1,2 @@
-[Dedupe ](https://github.com/dedupeio/dedupe)
+- [Dedupe ](https://github.com/dedupeio/dedupe) - A python library for accurate and scalable fuzzy matching, record deduplication and entity-resolution.
+- [Zingg](https://github.com/zinggAI/zingg) - Scalable fuzzy matching for data mastering, deduplication and entity resolution.
